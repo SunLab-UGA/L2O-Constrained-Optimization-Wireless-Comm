@@ -5,6 +5,7 @@ This folder contains the reference implementation of the methods described in:
 > **Feasibility-Aware Learning-to-Optimize for Wireless Resource Allocation.**
 > arXiv preprint. https://doi.org/10.48550/arXiv.2509.02417
 
+This papaer has been accept by IEEE Wireless Communications.
 Please cite the paper if you use this code:
 
 ```bibtex
@@ -16,7 +17,7 @@ Please cite the paper if you use this code:
   url     = {https://doi.org/10.48550/arXiv.2509.02417}
 }
 ```
-
+ The corresponding dataset is released on: https://huggingface.co/datasets/HanwenZhanguga/constrained_l2o_wcm_2026
 ---
 
 ## 1. What this project does
