@@ -5,7 +5,7 @@ This folder contains the reference implementation of the methods described in:
 > **Feasibility-Aware Learning-to-Optimize for Wireless Resource Allocation.**
 > arXiv preprint. https://doi.org/10.48550/arXiv.2509.02417
 
-This paper has been accepted by IEEE Wireless Communications. Please cite the paper if you use this code:
+This paper has been accepted by IEEE Wireless Communications Magazine. Please cite the paper if you use this code:
 
 ```bibtex
 @article{feasibility_l2o_2025,
