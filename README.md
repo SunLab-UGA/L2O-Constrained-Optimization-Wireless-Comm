@@ -3,19 +3,23 @@
 This folder contains the reference implementation of the methods described in:
 
 > **Feasibility-Aware Learning-to-Optimize for Wireless Resource Allocation.**
-> arXiv preprint. https://doi.org/10.48550/arXiv.2509.02417
+> 
+> https://ieeexplore.ieee.org/abstract/document/11578057
 
 This papaer has been accept by IEEE Wireless Communications.
 Please cite the paper if you use this code:
 
 ```bibtex
-@article{feasibility_l2o_2025,
-  title   = {Feasibility-Aware Learning-to-Optimize for Wireless Resource Allocation},
-  journal = {arXiv preprint arXiv:2509.02417},
-  year    = {2025},
-  doi     = {10.48550/arXiv.2509.02417},
-  url     = {https://doi.org/10.48550/arXiv.2509.02417}
-}
+@ARTICLE{11578057,
+  author={Zhang, Hanwen and Sun, Haijian},
+  journal={IEEE Wireless Communications}, 
+  title={Feasibility-Aware Learning-to-Optimize for Wireless Resource Allocation}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={1-8},
+  keywords={Optimization;Modeling;Learning (artificial intelligence);Wireless communication;Architecture;Computer architecture;Design methodology;Training;Labeling;Interference;Resource allocation;learning-to-optimize;feasibility-aware;deep learning;constrained optimization},
+  doi={10.1109/MWC.2026.3695828}}
 ```
  The corresponding dataset is released on: https://huggingface.co/datasets/HanwenZhanguga/constrained_l2o_wcm_2026
 ---
